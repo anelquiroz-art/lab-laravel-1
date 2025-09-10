@@ -18,9 +18,11 @@ Este proyecto es un laboratorio práctico en el que se utiliza el framework Lara
 - Crear rutas y controladores.
 - Entender la estructura de carpetas de Laravel.
 - Probar solicitudes en el navegador y en las herramientas de desarrollador.
+## 🚀 Actualización
+Este README fue actualizado como parte del Laboratorio 4 para practicar Pull Requests en GitHub.
 
 ## Pasos para ejecutar el proyecto
 1. Clonar este repositorio:
    ```bash
-   git clone https://github.com/anelquiroz-art/lab-laravel-1.git
-   cd lab-laravel-1
+   https://github.com/anelquiroz-art/lab-laravel-1.git
+   

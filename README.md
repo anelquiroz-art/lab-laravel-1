@@ -4,7 +4,7 @@
 Universidad Adventista de Bolivia
 
 ## Materia
-Ingeniería de Software II
+Taller de Programación
 
 ## Estudiante
 Anel Kahori
@@ -22,5 +22,5 @@ Este proyecto es un laboratorio práctico en el que se utiliza el framework Lara
 ## Pasos para ejecutar el proyecto
 1. Clonar este repositorio:
    ```bash
-   git clone https://github.com/usuario/lab-laravel-1.git
+   git clone https://github.com/anelquiroz-art/lab-laravel-1.git
    cd lab-laravel-1
